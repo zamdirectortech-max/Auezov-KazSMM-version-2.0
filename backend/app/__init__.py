@@ -1,0 +1,1 @@
+"""Auezov KazSMM API package."""
